@@ -1,28 +1,9 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-11-29T02:05:18.706700+00:00",
-  "new_items_this_run": 1,
-  "new_items": [
-    {
-      "id": "issue:6671041224",
-      "type": "issue",
-      "title": "[Report] CUH-____ on __.__",
-      "summary": "### Console model CUH-2115A ### Firmware and GoldHEN version 14.00 ### Android TV for PS4 version Android 13 / 1.1 ### Package filename and build _No response_ ### First install or later launch? First install ### How far did it get? Stopped with a message in the launcher ### Messages on screen firmware 14.00 isnt supported yet ### What works? (if Android started) - [ ] Picture and sound over HDMI - [x] Wi-Fi - [ ] Ethernet - [ ] Bluetooth controller or remote - [ ] Video playback (say which app below) - [ ] Restart / Shut down from Android ### Logs i saw a yt vid and it worked on him prop cuz he has an older firmware but i have the 14.00 and it said not supported yet",
-      "author": "omargondy307-rgb",
-      "url": "https://github.com/odiecay/android-tv-ps4/issues/109",
-      "updated_at": "2026-11-28T20:57:37Z",
-      "source": "GitHub",
-      "score": 19,
-      "reasons": [
-        "PS4",
-        "14.00",
-        "rop",
-        "hen",
-        "goldhen"
-      ]
-    }
-  ],
+  "updated_at": "2026-11-29T10:24:18.180072+00:00",
+  "new_items_this_run": 0,
+  "new_items": [],
   "searches_performed": 16,
   "errors": [],
   "items": [
