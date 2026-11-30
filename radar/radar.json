@@ -1,9 +1,55 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-11-29T18:54:39.935657+00:00",
-  "new_items_this_run": 0,
-  "new_items": [],
+  "updated_at": "2026-11-30T01:21:33.355654+00:00",
+  "new_items_this_run": 2,
+  "new_items": [
+    {
+      "id": "issue:6685460430",
+      "type": "pull_request",
+      "title": "Fix PlatinumHen PS4 14.02 GoldHEN launch chain",
+      "summary": "Replaces the old PSPulse/Afterglow-only 14.02 route with the maintained Wobkot + Afterglow combined host, which routes PS4 14.00–14.02 through the validated WebKit primitive and Afterglow kernel stage with GoldHEN default. Updates the Android launcher and HTTP server to serve modern modules, payloads, and run diagnostics. CI runs upstream static checks before building the APK.",
+      "author": "Plutana-eng-hash",
+      "url": "https://github.com/Plutana-eng-hash/ps4-host-offline-goldhen/pull/3",
+      "updated_at": "2026-11-29T23:12:39Z",
+      "source": "GitHub",
+      "score": 39,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "webkit",
+        "kernel",
+        "primitive",
+        "chain",
+        "payload",
+        "hen",
+        "goldhen"
+      ]
+    },
+    {
+      "id": "issue:6684196326",
+      "type": "pull_request",
+      "title": "Build PlatinumHen Android PS4 host and original loader framework",
+      "summary": "## What this adds - Purple/black PlatinumHen Android companion app. - Embedded HTTP server on port 8135 that serves bundled host pages directly from the phone to a PS4 browser on the same LAN. - Original firmware 14.00–14.02 loader UI and status API. - Payload status page and plugin directory/manifest scaffolding. - GitHub Actions debug APK build and artifact upload. ## Important scope and limitations This is an original host/loader framework, **not a working PS4 jailbreak yet**. No verified firmware 14.02 kernel exploit or PlatinumHen HEN payload is included. The loader intentionally reports these modules as unavailable and does not pass off an upstream GoldHEN payload as PlatinumHen. A functional HEN still requires a firmware-matched exploit chain and console-side payload implementation and testing. The Android app cannot modify the PS4 XMB or replace the PS+ icon. The existing upstrea",
+      "author": "Plutana-eng-hash",
+      "url": "https://github.com/Plutana-eng-hash/ps4-host-offline-goldhen/pull/1",
+      "updated_at": "2026-11-29T21:15:20Z",
+      "source": "GitHub",
+      "score": 38,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "kernel",
+        "chain",
+        "exploit",
+        "payload",
+        "jailbreak",
+        "hen",
+        "goldhen",
+        "debug"
+      ]
+    }
+  ],
   "searches_performed": 16,
   "errors": [],
   "items": [
@@ -52,6 +98,28 @@
       ]
     },
     {
+      "id": "issue:6685460430",
+      "type": "pull_request",
+      "title": "Fix PlatinumHen PS4 14.02 GoldHEN launch chain",
+      "summary": "Replaces the old PSPulse/Afterglow-only 14.02 route with the maintained Wobkot + Afterglow combined host, which routes PS4 14.00–14.02 through the validated WebKit primitive and Afterglow kernel stage with GoldHEN default. Updates the Android launcher and HTTP server to serve modern modules, payloads, and run diagnostics. CI runs upstream static checks before building the APK.",
+      "author": "Plutana-eng-hash",
+      "url": "https://github.com/Plutana-eng-hash/ps4-host-offline-goldhen/pull/3",
+      "updated_at": "2026-11-29T23:12:39Z",
+      "source": "GitHub",
+      "score": 39,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "webkit",
+        "kernel",
+        "primitive",
+        "chain",
+        "payload",
+        "hen",
+        "goldhen"
+      ]
+    },
+    {
       "id": "issue:6525813924",
       "type": "pull_request",
       "title": "Ps4HardwareProbe: read-only hardware probe payload for every PS4 model and firmware",
@@ -93,6 +161,29 @@
         "payload",
         "hen",
         "goldhen"
+      ]
+    },
+    {
+      "id": "issue:6684196326",
+      "type": "pull_request",
+      "title": "Build PlatinumHen Android PS4 host and original loader framework",
+      "summary": "## What this adds - Purple/black PlatinumHen Android companion app. - Embedded HTTP server on port 8135 that serves bundled host pages directly from the phone to a PS4 browser on the same LAN. - Original firmware 14.00–14.02 loader UI and status API. - Payload status page and plugin directory/manifest scaffolding. - GitHub Actions debug APK build and artifact upload. ## Important scope and limitations This is an original host/loader framework, **not a working PS4 jailbreak yet**. No verified firmware 14.02 kernel exploit or PlatinumHen HEN payload is included. The loader intentionally reports these modules as unavailable and does not pass off an upstream GoldHEN payload as PlatinumHen. A functional HEN still requires a firmware-matched exploit chain and console-side payload implementation and testing. The Android app cannot modify the PS4 XMB or replace the PS+ icon. The existing upstrea",
+      "author": "Plutana-eng-hash",
+      "url": "https://github.com/Plutana-eng-hash/ps4-host-offline-goldhen/pull/1",
+      "updated_at": "2026-11-29T21:15:20Z",
+      "source": "GitHub",
+      "score": 38,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "kernel",
+        "chain",
+        "exploit",
+        "payload",
+        "jailbreak",
+        "hen",
+        "goldhen",
+        "debug"
       ]
     },
     {
