@@ -1,9 +1,47 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-01T12:15:27.917147+00:00",
-  "new_items_this_run": 0,
-  "new_items": [],
+  "updated_at": "2026-12-02T10:57:05.922335+00:00",
+  "new_items_this_run": 2,
+  "new_items": [
+    {
+      "id": "issue:6740486000",
+      "type": "pull_request",
+      "title": "Change 1402.js to 1400_1402.js to support both firmware versions and remove 1400.js",
+      "summary": "As we already know, the Afterglow exploit for PS4 firmware 14.02 also supports firmware 14.00. Today, out of curiosity, I decided to experiment with your repository, which I have been using as a local host. I noticed that there were two separate JavaScript files for firmware 14.00 and 14.02. So, I tried copying `1402.js`, renaming it to `1400_1402.js`, and updating both `cache.manifest` and `index.html` accordingly. And boom! It worked perfectly. I tested it 5 times, and all 5 attempts completed successfully without a single error. In comparison, when using the original `1400.js`, I would typically encounter 1–2 failures out of 5 attempts, resulting in memory errors or even kernel panics. This change also simplifies the file structure by combining support for both firmware versions into a single JavaScript file instead of maintaining two separate files. Below is the evidence from my test",
+      "author": "dandypandjukang",
+      "url": "https://github.com/KAR0218/KAR0218.github.io/pull/19",
+      "updated_at": "2026-12-02T09:44:49Z",
+      "source": "GitHub",
+      "score": 22,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "kernel",
+        "exploit",
+        "hen"
+      ]
+    },
+    {
+      "id": "issue:6730681951",
+      "type": "issue",
+      "title": "[PS4 Pro CUH-7115B / FW 14.00] White squares and geometric artifacts on screen in CachyOS",
+      "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
+      "author": "tomasjohnson-7",
+      "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
+      "updated_at": "2026-12-02T00:38:20Z",
+      "source": "GitHub",
+      "score": 21,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "payload",
+        "hen",
+        "goldhen",
+        "debug"
+      ]
+    }
+  ],
   "searches_performed": 16,
   "errors": [],
   "items": [
@@ -288,7 +326,7 @@
       "summary": "Self-hosted WebKitty exploit host + GoldHEN payload injector for PS4 FW 14.00 (Home Assistant add-on)",
       "author": "silasbp-hue",
       "url": "https://github.com/silasbp-hue/s4-jb-host",
-      "updated_at": "2026-11-17T22:15:34Z",
+      "updated_at": "2026-12-01T13:42:46Z",
       "source": "GitHub",
       "score": 29,
       "reasons": [
@@ -703,6 +741,24 @@
       ]
     },
     {
+      "id": "issue:6740486000",
+      "type": "pull_request",
+      "title": "Change 1402.js to 1400_1402.js to support both firmware versions and remove 1400.js",
+      "summary": "As we already know, the Afterglow exploit for PS4 firmware 14.02 also supports firmware 14.00. Today, out of curiosity, I decided to experiment with your repository, which I have been using as a local host. I noticed that there were two separate JavaScript files for firmware 14.00 and 14.02. So, I tried copying `1402.js`, renaming it to `1400_1402.js`, and updating both `cache.manifest` and `index.html` accordingly. And boom! It worked perfectly. I tested it 5 times, and all 5 attempts completed successfully without a single error. In comparison, when using the original `1400.js`, I would typically encounter 1–2 failures out of 5 attempts, resulting in memory errors or even kernel panics. This change also simplifies the file structure by combining support for both firmware versions into a single JavaScript file instead of maintaining two separate files. Below is the evidence from my test",
+      "author": "dandypandjukang",
+      "url": "https://github.com/KAR0218/KAR0218.github.io/pull/19",
+      "updated_at": "2026-12-02T09:44:49Z",
+      "source": "GitHub",
+      "score": 22,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "kernel",
+        "exploit",
+        "hen"
+      ]
+    },
+    {
       "id": "issue:5783655726",
       "type": "pull_request",
       "title": "Harden scanner bounds checks and correct research evidence",
@@ -736,6 +792,25 @@
         "kernel",
         "exploit",
         "hen"
+      ]
+    },
+    {
+      "id": "issue:6730681951",
+      "type": "issue",
+      "title": "[PS4 Pro CUH-7115B / FW 14.00] White squares and geometric artifacts on screen in CachyOS",
+      "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
+      "author": "tomasjohnson-7",
+      "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
+      "updated_at": "2026-12-02T00:38:20Z",
+      "source": "GitHub",
+      "score": 21,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "payload",
+        "hen",
+        "goldhen",
+        "debug"
       ]
     },
     {
@@ -972,6 +1047,24 @@
       ]
     },
     {
+      "id": "issue:6635455078",
+      "type": "issue",
+      "title": "App nativa de PS4: validar arranque y mando en hardware",
+      "summary": "## Alcance La app del icono Lodestar usa VideoOut, Pad y el teclado de sistema. La interfaz consume la API local del payload en el puerto 8770. Ya se ha compilado el PKG y probado el cliente HTTP en host. Falta validar la integración con la consola. ## Prueba en PS4 - [ ] Instalar `lodestar-panel.pkg` de una compilación que incluya la app nativa. Probar tanto una instalación limpia como una actualización del icono anterior. - [ ] Abrir sin el payload, cargar Lodestar y comprobar que la biblioteca vuelve a estar disponible sin reiniciar la app. - [ ] Recorrer biblioteca, filtros, carátulas y fichas con el mando. Abrir y cancelar el teclado con △. Comprobar que ○ vuelve y cierra la app desde biblioteca. - [ ] Con paquetes de prueba, comprobar escaneo, confirmación de quitar/restaurar, guardado de ajustes y encolado de un enlace con destino elegido. - [ ] Comprobar 13.52 y 14.00 con GoldHEN",
+      "author": "felipebasurto",
+      "url": "https://github.com/felipebasurto/Lodestar-PS4/issues/13",
+      "updated_at": "2026-12-01T13:20:52Z",
+      "source": "GitHub",
+      "score": 19,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "payload",
+        "hen",
+        "goldhen"
+      ]
+    },
+    {
       "id": "issue:6671041224",
       "type": "issue",
       "title": "[Report] CUH-____ on __.__",
@@ -985,24 +1078,6 @@
         "PS4",
         "14.00",
         "rop",
-        "hen",
-        "goldhen"
-      ]
-    },
-    {
-      "id": "issue:6635455078",
-      "type": "issue",
-      "title": "App nativa de PS4: validar arranque y mando en hardware",
-      "summary": "## Alcance La app del icono Lodestar usa VideoOut, Pad y el teclado de sistema. La interfaz consume la API local del payload en el puerto 8770. Ya se ha compilado el PKG y probado el cliente HTTP en host. Falta validar la integración con la consola. ## Prueba en PS4 - [ ] Instalar `lodestar-panel.pkg` de una compilación que incluya la app nativa. Probar tanto una instalación limpia como una actualización del icono anterior. - [ ] Abrir sin el payload, cargar Lodestar y comprobar que la biblioteca vuelve a estar disponible sin reiniciar la app. - [ ] Recorrer biblioteca, filtros, carátulas y fichas con el mando. Abrir y cancelar el teclado con △. Comprobar que ○ vuelve y cierra la app desde biblioteca. - [ ] Con paquetes de prueba, comprobar escaneo, confirmación de quitar/restaurar, guardado de ajustes y encolado de un enlace con destino elegido. - [ ] Comprobar 13.52 y 14.00 con GoldHEN",
-      "author": "felipebasurto",
-      "url": "https://github.com/felipebasurto/Lodestar-PS4/issues/13",
-      "updated_at": "2026-11-26T21:34:59Z",
-      "source": "GitHub",
-      "score": 19,
-      "reasons": [
-        "PS4",
-        "14.00",
-        "payload",
         "hen",
         "goldhen"
       ]
