@@ -1,43 +1,25 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-02T10:57:05.922335+00:00",
-  "new_items_this_run": 2,
+  "updated_at": "2026-12-03T13:25:18.333814+00:00",
+  "new_items_this_run": 1,
   "new_items": [
     {
-      "id": "issue:6740486000",
+      "id": "issue:6755751051",
       "type": "pull_request",
-      "title": "Change 1402.js to 1400_1402.js to support both firmware versions and remove 1400.js",
-      "summary": "As we already know, the Afterglow exploit for PS4 firmware 14.02 also supports firmware 14.00. Today, out of curiosity, I decided to experiment with your repository, which I have been using as a local host. I noticed that there were two separate JavaScript files for firmware 14.00 and 14.02. So, I tried copying `1402.js`, renaming it to `1400_1402.js`, and updating both `cache.manifest` and `index.html` accordingly. And boom! It worked perfectly. I tested it 5 times, and all 5 attempts completed successfully without a single error. In comparison, when using the original `1400.js`, I would typically encounter 1–2 failures out of 5 attempts, resulting in memory errors or even kernel panics. This change also simplifies the file structure by combining support for both firmware versions into a single JavaScript file instead of maintaining two separate files. Below is the evidence from my test",
-      "author": "dandypandjukang",
-      "url": "https://github.com/KAR0218/KAR0218.github.io/pull/19",
-      "updated_at": "2026-12-02T09:44:49Z",
+      "title": "PS4: add 14.02 support and fix the kernel write path behind PT_ATTACH",
+      "summary": "## What Adds validated PS4 **14.02** support (kernel fw `0x14020001`) and fixes the defect that was blocking it: on this firmware `kernel_copyin()` never wrote to the kernel, so every gate patch reported success while changing nothing and `PT_ATTACH` kept returning `EPERM`. Streaming now works end to end on 14.02 with no ps4debug-NG, from a cold console start. ## How it was found The starting point was the 14.00 report in #4: runtime layout discovery, gates armed, Avcap `Init`/`Open`/`Start` at `0x0`. On 14.02 the same code armed its gates and then failed at `PT_ATTACH` with `errno=1`, which the payload surfaced as `RemotePlay attach failed stage=PT_ATTACH errno=1 pid=47`. Three things were ruled out first, because the static dump cannot distinguish them from a real cause: 1. **A missing gate.** The 14.02 kernel code image was dumped (`pbs-dump` with the new `PBS_PS4_DUMP_KERNEL_CODE=1`)",
+      "author": "interverti",
+      "url": "https://github.com/seregonwar/PBS-Payload/pull/49",
+      "updated_at": "2026-12-02T22:49:28Z",
       "source": "GitHub",
-      "score": 22,
+      "score": 24,
       "reasons": [
         "PS4",
         "14.00",
         "kernel",
-        "exploit",
-        "hen"
-      ]
-    },
-    {
-      "id": "issue:6730681951",
-      "type": "issue",
-      "title": "[PS4 Pro CUH-7115B / FW 14.00] White squares and geometric artifacts on screen in CachyOS",
-      "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
-      "author": "tomasjohnson-7",
-      "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
-      "updated_at": "2026-12-02T00:38:20Z",
-      "source": "GitHub",
-      "score": 21,
-      "reasons": [
-        "PS4",
-        "14.00",
         "payload",
         "hen",
-        "goldhen",
         "debug"
       ]
     }
@@ -474,6 +456,25 @@
       ]
     },
     {
+      "id": "issue:6755751051",
+      "type": "pull_request",
+      "title": "PS4: add 14.02 support and fix the kernel write path behind PT_ATTACH",
+      "summary": "## What Adds validated PS4 **14.02** support (kernel fw `0x14020001`) and fixes the defect that was blocking it: on this firmware `kernel_copyin()` never wrote to the kernel, so every gate patch reported success while changing nothing and `PT_ATTACH` kept returning `EPERM`. Streaming now works end to end on 14.02 with no ps4debug-NG, from a cold console start. ## How it was found The starting point was the 14.00 report in #4: runtime layout discovery, gates armed, Avcap `Init`/`Open`/`Start` at `0x0`. On 14.02 the same code armed its gates and then failed at `PT_ATTACH` with `errno=1`, which the payload surfaced as `RemotePlay attach failed stage=PT_ATTACH errno=1 pid=47`. Three things were ruled out first, because the static dump cannot distinguish them from a real cause: 1. **A missing gate.** The 14.02 kernel code image was dumped (`pbs-dump` with the new `PBS_PS4_DUMP_KERNEL_CODE=1`)",
+      "author": "interverti",
+      "url": "https://github.com/seregonwar/PBS-Payload/pull/49",
+      "updated_at": "2026-12-02T22:49:28Z",
+      "source": "GitHub",
+      "score": 24,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "kernel",
+        "payload",
+        "hen",
+        "debug"
+      ]
+    },
+    {
       "id": "issue:6307753500",
       "type": "issue",
       "title": "[v0.84] Base PS4 - App closes on every loading screen, log ends after skipping pipeline ec9f33dc77ef7436",
@@ -801,7 +802,7 @@
       "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
       "author": "tomasjohnson-7",
       "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
-      "updated_at": "2026-12-02T00:38:20Z",
+      "updated_at": "2026-12-03T07:09:43Z",
       "source": "GitHub",
       "score": 21,
       "reasons": [
