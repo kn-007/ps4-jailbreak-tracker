@@ -1,29 +1,9 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-03T13:25:18.333814+00:00",
-  "new_items_this_run": 1,
-  "new_items": [
-    {
-      "id": "issue:6755751051",
-      "type": "pull_request",
-      "title": "PS4: add 14.02 support and fix the kernel write path behind PT_ATTACH",
-      "summary": "## What Adds validated PS4 **14.02** support (kernel fw `0x14020001`) and fixes the defect that was blocking it: on this firmware `kernel_copyin()` never wrote to the kernel, so every gate patch reported success while changing nothing and `PT_ATTACH` kept returning `EPERM`. Streaming now works end to end on 14.02 with no ps4debug-NG, from a cold console start. ## How it was found The starting point was the 14.00 report in #4: runtime layout discovery, gates armed, Avcap `Init`/`Open`/`Start` at `0x0`. On 14.02 the same code armed its gates and then failed at `PT_ATTACH` with `errno=1`, which the payload surfaced as `RemotePlay attach failed stage=PT_ATTACH errno=1 pid=47`. Three things were ruled out first, because the static dump cannot distinguish them from a real cause: 1. **A missing gate.** The 14.02 kernel code image was dumped (`pbs-dump` with the new `PBS_PS4_DUMP_KERNEL_CODE=1`)",
-      "author": "interverti",
-      "url": "https://github.com/seregonwar/PBS-Payload/pull/49",
-      "updated_at": "2026-12-02T22:49:28Z",
-      "source": "GitHub",
-      "score": 24,
-      "reasons": [
-        "PS4",
-        "14.00",
-        "kernel",
-        "payload",
-        "hen",
-        "debug"
-      ]
-    }
-  ],
+  "updated_at": "2026-12-04T08:25:22.015442+00:00",
+  "new_items_this_run": 0,
+  "new_items": [],
   "searches_performed": 16,
   "errors": [],
   "items": [
@@ -802,7 +782,7 @@
       "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
       "author": "tomasjohnson-7",
       "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
-      "updated_at": "2026-12-03T07:09:43Z",
+      "updated_at": "2026-12-04T03:55:17Z",
       "source": "GitHub",
       "score": 21,
       "reasons": [
