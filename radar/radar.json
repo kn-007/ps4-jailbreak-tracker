@@ -1,7 +1,7 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-05T00:14:06.244182+00:00",
+  "updated_at": "2026-12-05T07:46:55.058775+00:00",
   "new_items_this_run": 0,
   "new_items": [],
   "searches_performed": 16,
@@ -1028,6 +1028,24 @@
       ]
     },
     {
+      "id": "issue:6577228667",
+      "type": "pull_request",
+      "title": "Add Toy Story 3 Complete Edition (CUSA56930) patches",
+      "summary": "Toy Story 3 Complete Edition (CUSA56930) v01.02 Patches: - 60 FPS - 60 FPS + loading screen fix (fixed 1/30 step changed to 1/60) - Resolution 2560x1440 - Resolution 3840x2160 Tested on PS4 Pro, FW 14.00, GoldHEN: - 60 FPS + 1440p: stable, similar performance to stock 1080p/30 - 60 FPS + 4K: runs, minor frame drops Not tested on base PS4.",
+      "author": "NaughtyCoffeeHamster",
+      "url": "https://github.com/illusionyy/PS-Game-Patch/pull/397",
+      "updated_at": "2026-12-05T06:14:04Z",
+      "source": "GitHub",
+      "score": 19,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "rop",
+        "hen",
+        "goldhen"
+      ]
+    },
+    {
       "id": "issue:6635455078",
       "type": "issue",
       "title": "App nativa de PS4: validar arranque y mando en hardware",
@@ -1053,24 +1071,6 @@
       "author": "omargondy307-rgb",
       "url": "https://github.com/odiecay/android-tv-ps4/issues/109",
       "updated_at": "2026-11-28T20:57:37Z",
-      "source": "GitHub",
-      "score": 19,
-      "reasons": [
-        "PS4",
-        "14.00",
-        "rop",
-        "hen",
-        "goldhen"
-      ]
-    },
-    {
-      "id": "issue:6577228667",
-      "type": "pull_request",
-      "title": "Add Toy Story 3 Complete Edition (CUSA56930) patches",
-      "summary": "Toy Story 3 Complete Edition (CUSA56930) v01.02 Patches: - 60 FPS - 60 FPS + loading screen fix (fixed 1/30 step changed to 1/60) - Resolution 2560x1440 - Resolution 3840x2160 Tested on PS4 Pro, FW 14.00, GoldHEN: - 60 FPS + 1440p: stable, similar performance to stock 1080p/30 - 60 FPS + 4K: runs, minor frame drops Not tested on base PS4.",
-      "author": "NaughtyCoffeeHamster",
-      "url": "https://github.com/illusionyy/PS-Game-Patch/pull/397",
-      "updated_at": "2026-11-24T07:55:51Z",
       "source": "GitHub",
       "score": 19,
       "reasons": [
