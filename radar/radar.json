@@ -1,7 +1,7 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-08T03:12:51.664947+00:00",
+  "updated_at": "2026-12-08T14:26:33.136287+00:00",
   "new_items_this_run": 0,
   "new_items": [],
   "searches_performed": 16,
@@ -782,7 +782,7 @@
       "summary": "I successfully booted CachyOS on my PS4 Pro, and the system works completely fine, but I am experiencing severe graphical corruption (white squares, lines, and geometric shapes covering the screen) right from the SDDM login screen and across the entire desktop. System Details: Console Model: PS4 Pro CUH-7115B (Baikal southbridge) Firmware: 14.00 (using GoldHEN + 2GB Linux payload) Distro: CachyOS (booting from /data/linux/boot) Mesa Version: mesa-git / lib32-mesa-git 25.1.0_devel.202213.0fd70ee9def (PS4 patched build) Bootargs: panic=0 quiet loglevel=1 clocksource=tsc tsc=reliable consoleblank=0 net.ifnames=0 radeon.dpm=0 amdgpu.dpm=0 drm.debug=0x4 log_buf_len=4M console=ttyS0,115200n8 console=tty0 video=HDMI-A-1:1920x1080@60D amdgpu.gttsize=5120 ttm.pages_limit=1310720 What I have already tried without success: Installed XFCE and switched both SDDM and the desktop session from Wayland t",
       "author": "tomasjohnson-7",
       "url": "https://github.com/blue0x1/ps4-multiboot/issues/28",
-      "updated_at": "2026-12-04T03:55:17Z",
+      "updated_at": "2026-12-08T06:13:51Z",
       "source": "GitHub",
       "score": 21,
       "reasons": [
