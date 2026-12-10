@@ -1,31 +1,9 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-10T03:46:29.982214+00:00",
-  "new_items_this_run": 1,
-  "new_items": [
-    {
-      "id": "issue:6909619659",
-      "type": "issue",
-      "title": "[Bug] Built-in Package Installer Fails With Code 0x80990004 on Certain Firmware Versions",
-      "summary": "### Console PS4 ### Firmware 9.00, 13.52, 14.00 ### nexHEN version v1.00 (build 769) ### Area Package installer ### What happened? 1. Open WebKitty 2. Select nexHEN 3. Select appropriate exploit chain for firmware version - 9.00 PSFree-Lapse bundle - 13.52 Wobkot Afterglow - 14.00 Wobkot Afterglow 4. Try to install a FPKG via nexHEN UI 5. Package install will fail with code 0x80990004 ### How was nexHEN loaded, and what else was running? nexHEN was loaded with WebKitty in all tests, nothing else was running. ### Logs and screenshots ## 9.00 bootstrapper.txt ``` [INFO] [Boot] nexHEN PS4 v1.00 build 769 starting [INFO] [Boot] The stub started the bundled loader; keeping it [INFO] [Kstuff] Preparing PS4HEN patches for firmware 9.00 [INFO] [Kstuff] ps4-hen exploit cleanup patches already applied [INFO] [Kstuff] Kernel crash log patch already applied [INFO] [Kstuff] Firmware 9.00 image verifi",
-      "author": "OCsonic",
-      "url": "https://github.com/ItsJokerZz/nexHEN/issues/43",
-      "updated_at": "2026-12-10T01:42:38Z",
-      "source": "GitHub",
-      "score": 37,
-      "reasons": [
-        "PS4",
-        "14.00",
-        "webkit",
-        "kernel",
-        "rop",
-        "chain",
-        "exploit",
-        "hen"
-      ]
-    }
-  ],
+  "updated_at": "2026-12-10T18:59:25.539997+00:00",
+  "new_items_this_run": 0,
+  "new_items": [],
   "searches_performed": 16,
   "errors": [],
   "items": [
@@ -169,7 +147,7 @@
       "summary": "### Console PS4 ### Firmware 9.00, 13.52, 14.00 ### nexHEN version v1.00 (build 769) ### Area Package installer ### What happened? 1. Open WebKitty 2. Select nexHEN 3. Select appropriate exploit chain for firmware version - 9.00 PSFree-Lapse bundle - 13.52 Wobkot Afterglow - 14.00 Wobkot Afterglow 4. Try to install a FPKG via nexHEN UI 5. Package install will fail with code 0x80990004 ### How was nexHEN loaded, and what else was running? nexHEN was loaded with WebKitty in all tests, nothing else was running. ### Logs and screenshots ## 9.00 bootstrapper.txt ``` [INFO] [Boot] nexHEN PS4 v1.00 build 769 starting [INFO] [Boot] The stub started the bundled loader; keeping it [INFO] [Kstuff] Preparing PS4HEN patches for firmware 9.00 [INFO] [Kstuff] ps4-hen exploit cleanup patches already applied [INFO] [Kstuff] Kernel crash log patch already applied [INFO] [Kstuff] Firmware 9.00 image verifi",
       "author": "OCsonic",
       "url": "https://github.com/ItsJokerZz/nexHEN/issues/43",
-      "updated_at": "2026-12-10T01:42:38Z",
+      "updated_at": "2026-12-10T07:54:53Z",
       "source": "GitHub",
       "score": 37,
       "reasons": [
@@ -825,7 +803,7 @@
       "summary": "### Console PS4 ### Firmware 14.00 ### nexHEN version 1.00 ### Area Package installer ### What happened? Tried to update Jobee'sLair to 2.0.1 in-app. Didn't work. Deleted Jobee'sLair, downloaded the newest pkg and tried to install via web access. Got error code **0x80990004** Tried with GoldHEN afterwards with no issues. ### How was nexHEN loaded, and what else was running? via http://webkitty.arabpixel.net/ with nothing else running ### Logs and screenshots _No response_ ### Checklist - [x] I searched the existing issues and am on the latest release.",
       "author": "eg0n-621",
       "url": "https://github.com/ItsJokerZz/nexHEN/issues/27",
-      "updated_at": "2026-12-10T01:40:16Z",
+      "updated_at": "2026-12-10T18:40:29Z",
       "source": "GitHub",
       "score": 21,
       "reasons": [
