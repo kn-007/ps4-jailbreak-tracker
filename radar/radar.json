@@ -1,45 +1,28 @@
 {
   "version": 4,
   "target_firmware": "14.00",
-  "updated_at": "2026-12-09T12:47:33.078457+00:00",
-  "new_items_this_run": 2,
+  "updated_at": "2026-12-10T03:46:29.982214+00:00",
+  "new_items_this_run": 1,
   "new_items": [
     {
-      "id": "issue:6891145243",
+      "id": "issue:6909619659",
       "type": "issue",
-      "title": "[Bug] PKG installation Error with Homebrew software bug",
-      "summary": "### Console PS4 ### Firmware 14.00 ### nexHEN version 1.00 ### Area Package installer ### What happened? Tried to update Jobee'sLair to 2.0.1 in-app. Didn't work. Deleted Jobee'sLair, downloaded the newest pkg and tried to install via web access. Got error code **0x80990004** Tried with GoldHEN afterwards with no issues. ### How was nexHEN loaded, and what else was running? via http://webkitty.arabpixel.net/ with nothing else running ### Logs and screenshots _No response_ ### Checklist - [x] I searched the existing issues and am on the latest release.",
-      "author": "eg0n-621",
-      "url": "https://github.com/ItsJokerZz/nexHEN/issues/27",
-      "updated_at": "2026-12-09T08:53:54Z",
+      "title": "[Bug] Built-in Package Installer Fails With Code 0x80990004 on Certain Firmware Versions",
+      "summary": "### Console PS4 ### Firmware 9.00, 13.52, 14.00 ### nexHEN version v1.00 (build 769) ### Area Package installer ### What happened? 1. Open WebKitty 2. Select nexHEN 3. Select appropriate exploit chain for firmware version - 9.00 PSFree-Lapse bundle - 13.52 Wobkot Afterglow - 14.00 Wobkot Afterglow 4. Try to install a FPKG via nexHEN UI 5. Package install will fail with code 0x80990004 ### How was nexHEN loaded, and what else was running? nexHEN was loaded with WebKitty in all tests, nothing else was running. ### Logs and screenshots ## 9.00 bootstrapper.txt ``` [INFO] [Boot] nexHEN PS4 v1.00 build 769 starting [INFO] [Boot] The stub started the bundled loader; keeping it [INFO] [Kstuff] Preparing PS4HEN patches for firmware 9.00 [INFO] [Kstuff] ps4-hen exploit cleanup patches already applied [INFO] [Kstuff] Kernel crash log patch already applied [INFO] [Kstuff] Firmware 9.00 image verifi",
+      "author": "OCsonic",
+      "url": "https://github.com/ItsJokerZz/nexHEN/issues/43",
+      "updated_at": "2026-12-10T01:42:38Z",
       "source": "GitHub",
-      "score": 21,
+      "score": 37,
       "reasons": [
         "PS4",
         "14.00",
         "webkit",
-        "hen",
-        "goldhen",
-        "homebrew"
-      ]
-    },
-    {
-      "id": "issue:6888403612",
-      "type": "pull_request",
-      "title": "Rediseño Cyberpunk 2077 — MiniHost Night City",
-      "summary": "## Rediseño visual Night City + arranque automático por firmware ### Interfaz - Aplica la identidad visual inspirada en Cyberpunk 2077: negro profundo, amarillo neón, cian y rojo. - Mantiene la navegación manual disponible mediante `?manual=1`. - Conserva las atribuciones y avisos de licencia exigidos por los componentes de origen. ### Detección y arranque - La portada detecta el firmware desde el User-Agent de PS4 y deriva a la ruta específica. - Para CSSFontFace y PSFree/Lapse, selecciona GoldHEN v2.4b18.14 y activa el arranque automático. - Para 11.00–13.00, 13.02–13.52 y 14.00–14.02, utiliza las cadenas de jailbreak que ya están incluidas en esos hosts. - En 6.00–6.72 y 10.00–11.02 se usa CSSFontFace; 7.xx y 9.xx se limitan a las revisiones que sus propios hosts declaran compatibles. - Firmware no soportado y hosts de utilidades sin cadena automática (por ejemplo, 5.05) permanecen en",
-      "author": "MatheoV9",
-      "url": "https://github.com/MatheoV9/minihost/pull/1",
-      "updated_at": "2026-12-09T05:59:14Z",
-      "source": "GitHub",
-      "score": 21,
-      "reasons": [
-        "PS4",
-        "14.00",
+        "kernel",
         "rop",
-        "jailbreak",
-        "hen",
-        "goldhen"
+        "chain",
+        "exploit",
+        "hen"
       ]
     }
   ],
@@ -177,6 +160,27 @@
         "hen",
         "goldhen",
         "debug"
+      ]
+    },
+    {
+      "id": "issue:6909619659",
+      "type": "issue",
+      "title": "[Bug] Built-in Package Installer Fails With Code 0x80990004 on Certain Firmware Versions",
+      "summary": "### Console PS4 ### Firmware 9.00, 13.52, 14.00 ### nexHEN version v1.00 (build 769) ### Area Package installer ### What happened? 1. Open WebKitty 2. Select nexHEN 3. Select appropriate exploit chain for firmware version - 9.00 PSFree-Lapse bundle - 13.52 Wobkot Afterglow - 14.00 Wobkot Afterglow 4. Try to install a FPKG via nexHEN UI 5. Package install will fail with code 0x80990004 ### How was nexHEN loaded, and what else was running? nexHEN was loaded with WebKitty in all tests, nothing else was running. ### Logs and screenshots ## 9.00 bootstrapper.txt ``` [INFO] [Boot] nexHEN PS4 v1.00 build 769 starting [INFO] [Boot] The stub started the bundled loader; keeping it [INFO] [Kstuff] Preparing PS4HEN patches for firmware 9.00 [INFO] [Kstuff] ps4-hen exploit cleanup patches already applied [INFO] [Kstuff] Kernel crash log patch already applied [INFO] [Kstuff] Firmware 9.00 image verifi",
+      "author": "OCsonic",
+      "url": "https://github.com/ItsJokerZz/nexHEN/issues/43",
+      "updated_at": "2026-12-10T01:42:38Z",
+      "source": "GitHub",
+      "score": 37,
+      "reasons": [
+        "PS4",
+        "14.00",
+        "webkit",
+        "kernel",
+        "rop",
+        "chain",
+        "exploit",
+        "hen"
       ]
     },
     {
@@ -821,7 +825,7 @@
       "summary": "### Console PS4 ### Firmware 14.00 ### nexHEN version 1.00 ### Area Package installer ### What happened? Tried to update Jobee'sLair to 2.0.1 in-app. Didn't work. Deleted Jobee'sLair, downloaded the newest pkg and tried to install via web access. Got error code **0x80990004** Tried with GoldHEN afterwards with no issues. ### How was nexHEN loaded, and what else was running? via http://webkitty.arabpixel.net/ with nothing else running ### Logs and screenshots _No response_ ### Checklist - [x] I searched the existing issues and am on the latest release.",
       "author": "eg0n-621",
       "url": "https://github.com/ItsJokerZz/nexHEN/issues/27",
-      "updated_at": "2026-12-09T08:53:54Z",
+      "updated_at": "2026-12-10T01:40:16Z",
       "source": "GitHub",
       "score": 21,
       "reasons": [
